@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<meta name="description" content="Learn practical digital skills with EDVANTA. Explore structured courses in graphic design, video editing and web development, and build real projects at your own pace.">
+<meta property="og:title" content="EDVANTA — Where Ambition Ascends">
+<meta property="og:description" content="Practical, beginner-friendly courses built around real projects.">
+<meta property="og:type" content="website">
+<title>EDVANTA — Where Ambition Ascends</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#090914;--surface:#111122;--surface-2:#17172d;--surface-3:#20203a;
+  --text:#f7f6ff;--muted:#aaa9c3;--soft:#d5d2eb;--line:rgba(190,185,255,.14);
+  --purple:#a78bfa;--cyan:#67e8f9;--pink:#f0abfc;--green:#86efac;
+  --gradient:linear-gradient(110deg,#c4b5fd 0%,#67e8f9 55%,#f0abfc 100%);
+  --shadow:0 24px 80px rgba(0,0,0,.32);--radius:24px;--max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 0%,rgba(139,92,246,.18),transparent 35%),radial-gradient(ellipse at 92% 22%,rgba(34,211,238,.11),transparent 32%),radial-gradient(ellipse at 55% 100%,rgba(217,70,239,.08),transparent 35%)}
+a{color:inherit}
+button,input{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+.announcement{background:linear-gradient(90deg,rgba(139,92,246,.22),rgba(34,211,238,.13));border-bottom:1px solid var(--line);text-align:center;padding:9px 16px;color:#e9e5ff;font-size:.82rem}
+.announcement strong{color:var(--cyan);font-weight:700}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(9,9,20,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:800 1.18rem Sora,sans-serif;letter-spacing:-.04em}
+.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--gradient);color:#101020;font-size:1.1rem;box-shadow:0 6px 24px rgba(167,139,250,.24)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.92rem;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.menu-toggle{display:none}
+.btn.menu-signin{display:none}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:1px solid transparent;border-radius:999px;padding:12px 20px;background:var(--gradient);color:#101020;text-decoration:none;font-weight:700;font-size:.91rem;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(103,232,249,.14)}
+.btn.secondary{background:rgba(255,255,255,.035);border-color:var(--line);color:var(--text)}
+.btn.small{padding:9px 15px;font-size:.84rem}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.hero{position:relative;padding:100px 0 86px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:64px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(167,139,250,.3);background:rgba(139,92,246,.1);border-radius:999px;padding:7px 12px;color:#ded6ff;font-size:.78rem;font-weight:700;letter-spacing:.03em}
+.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1,h2,h3,h4{font-family:Sora, sans-serif;letter-spacing:-.045em}
+h1{font-size:clamp(2.9rem,6.2vw,5.25rem);line-height:1.04;margin:23px 0 22px;max-width:760px}
+.gradient-text{background:var(--gradient);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-copy{max-width:570px;color:var(--muted);font-size:1.08rem;line-height:1.8;margin:0 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:20px;margin-top:36px;color:var(--muted);font-size:.85rem}
+.hero-proof span{display:inline-flex;align-items:center;gap:8px}
+.check{color:var(--green);font-weight:800}
+.hero-visual{position:relative;min-height:390px;display:grid;place-items:center}
+.visual-orb{position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.28),rgba(34,211,238,.09) 48%,transparent 70%);filter:blur(4px)}
+.learning-card{position:relative;width:min(100%,410px);padding:22px;border:1px solid rgba(199,190,255,.2);border-radius:28px;background:linear-gradient(145deg,rgba(30,28,58,.94),rgba(15,18,35,.94));box-shadow:var(--shadow);transform:rotate(2deg)}
+.learning-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.78rem;margin-bottom:20px}
+.live-pill{border:1px solid rgba(134,239,172,.25);color:var(--green);background:rgba(134,239,172,.08);border-radius:99px;padding:5px 9px;font-size:.7rem;font-weight:700}
+.preview-art{height:190px;border-radius:19px;overflow:hidden;position:relative;background:linear-gradient(135deg,#4c1d95,#155e75 58%,#831843)}
+.preview-art::before,.preview-art::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.28);border-radius:50%}
+.preview-art::before{width:240px;height:240px;right:-40px;top:-90px}
+.preview-art::after{width:160px;height:160px;right:0;top:-50px}
+.art-label{position:absolute;left:22px;bottom:20px;font:700 1.5rem Sora,sans-serif;max-width:220px;line-height:1.2}
+.art-shape{position:absolute;width:105px;height:105px;right:55px;bottom:30px;border-radius:28px;transform:rotate(18deg);background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(255,255,255,.1));box-shadow:0 20px 50px rgba(0,0,0,.2)}
+.progress-row{display:flex;justify-content:space-between;align-items:center;margin:18px 0 8px;font-size:.83rem}
+.progress-row span:last-child{color:var(--cyan);font-weight:700}
+.progress{height:7px;background:#30304a;border-radius:99px;overflow:hidden}
+.progress i{display:block;width:68%;height:100%;border-radius:99px;background:var(--gradient)}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.mini-stat{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:13px;padding:10px;text-align:center}
+.mini-stat b{display:block;font:700 .95rem Sora,sans-serif}
+.mini-stat small{color:var(--muted);font-size:.68rem}
+.float-tag{z-index:2;position:absolute;border:1px solid var(--line);background:rgba(22,20,42,.94);backdrop-filter:blur(10px);box-shadow:var(--shadow);padding:11px 14px;border-radius:14px;font-size:.8rem;font-weight:700}
+.float-tag.one{left:-12px;top:52px}.float-tag.two{right:-10px;bottom:45px}
+.section{padding:78px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.kicker{color:var(--cyan);font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800;margin-bottom:9px}
+.section h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:0 0 12px}
+.section-intro{color:var(--muted);max-width:590px;margin:0}
+.text-link{color:var(--cyan);font-weight:700;text-decoration:none;white-space:nowrap}
+.course-tools{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.search-box{flex:1;min-width:220px;position:relative}
+.search-box input{width:100%;border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--text);padding:13px 16px 13px 43px;border-radius:13px}
+.search-icon{position:absolute;left:15px;top:10px;color:var(--muted);font-size:1.1rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.035);color:var(--muted);padding:10px 15px;cursor:pointer;font-size:.83rem}
+.filter[aria-pressed="true"]{background:rgba(167,139,250,.16);border-color:rgba(167,139,250,.55);color:#e8e0ff}
+.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.course-card{overflow:hidden;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(25,24,48,.96),rgba(15,15,29,.96));transition:transform .25s,border-color .25s,box-shadow .25s}
+.course-card:hover{transform:translateY(-6px);border-color:rgba(167,139,250,.5);box-shadow:0 18px 48px rgba(0,0,0,.24)}
+.course-art{height:175px;position:relative;overflow:hidden;padding:18px;display:flex;align-items:end}
+.course-art::before{content:"";position:absolute;width:210px;height:210px;border:1px solid rgba(255,255,255,.25);border-radius:50%;right:-55px;top:-80px}
+.course-art::after{content:"";position:absolute;width:140px;height:140px;border:1px solid rgba(255,255,255,.18);border-radius:50%;right:0;top:-35px}
+.course-art.design{background:linear-gradient(135deg,#5b21b6,#c026d3)}
+.course-art.video{background:linear-gradient(135deg,#0e7490,#312e81)}
+.course-art.web{background:linear-gradient(135deg,#047857,#164e63)}
+.course-art.ai{background:linear-gradient(135deg,#4338ca,#0891b2)}
+.course-art.school{background:linear-gradient(135deg,#9a3412,#be185d)}
+.course-art.computers{background:linear-gradient(135deg,#1d4ed8,#334155)}
+.course-art.stock{background:linear-gradient(135deg,#166534,#a16207)}
+.course-art .art-symbol{position:absolute;right:28px;top:25px;font-size:3.5rem;filter:drop-shadow(0 12px 15px rgba(0,0,0,.25))}
+.course-art .art-title{position:relative;z-index:1;font:700 1.2rem Sora,sans-serif;max-width:180px}
+.course-content{padding:22px}
+.course-meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.75rem;margin-bottom:10px}
+.course-content h3{font-size:1.15rem;margin:0 0 8px}
+.course-content p{color:var(--muted);font-size:.88rem;min-height:48px;margin:0 0 18px}
+.course-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.start-price small{display:block;color:var(--muted);font-size:.7rem}
+.start-price strong{font:700 1.15rem Sora,sans-serif}
+.empty-state{grid-column:1/-1;padding:35px;border:1px dashed var(--line);border-radius:18px;color:var(--muted);text-align:center}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.value-card{padding:25px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.025)}
+.value-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:14px;background:rgba(167,139,250,.14);font-size:1.2rem;margin-bottom:18px}
+.value-card h3{font-size:1rem;margin:0 0 8px}
+.value-card p{color:var(--muted);font-size:.88rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+.step{position:relative;padding:26px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.step-number{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:var(--gradient);color:#101020;font:800 1rem Sora,sans-serif;margin-bottom:20px}
+.step h3{font-size:1rem;margin:0 0 8px}
+.step p{color:var(--muted);font-size:.88rem;margin:0}
+.project-panel{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:38px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(125deg,rgba(91,33,182,.2),rgba(8,145,178,.12))}
+.project-panel h2{font-size:clamp(1.8rem,3vw,2.7rem);margin:0 0 14px}
+.project-panel p{color:var(--muted);margin:0 0 22px}
+.project-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px;transform:rotate(-2deg)}
+.project-tile{min-height:130px;border-radius:18px;padding:16px;display:flex;align-items:end;font:700 .95rem Sora,sans-serif;box-shadow:var(--shadow)}
+.project-tile:nth-child(1){background:linear-gradient(135deg,#7c3aed,#db2777)}
+.project-tile:nth-child(2){background:linear-gradient(135deg,#0e7490,#2563eb);margin-top:24px}
+.project-tile:nth-child(3){background:linear-gradient(135deg,#047857,#84cc16)}
+.project-tile:nth-child(4){background:linear-gradient(135deg,#9a3412,#eab308);margin-top:24px}
+.earn{display:grid;grid-template-columns:1fr .9fr;gap:35px;align-items:center;padding:36px;border-radius:28px;border:1px solid rgba(167,139,250,.25);background:linear-gradient(120deg,rgba(91,33,182,.25),rgba(14,116,144,.16))}
+.earn h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:0 0 12px}
+.earn p{color:var(--muted);margin:0 0 18px}
+.earn-box{background:rgba(8,8,20,.45);border:1px solid var(--line);border-radius:20px;padding:23px}
+.earn-box label{font-size:.85rem;color:var(--soft)}
+.earn-box input{width:100%;accent-color:var(--cyan);margin:16px 0}
+.earn-value{font:800 clamp(1.8rem,4vw,2.7rem) Sora,sans-serif;color:var(--cyan)}
+.disclaimer{font-size:.74rem!important;margin:10px 0 0!important}
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px;align-items:start}
+.faq-list details{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-list summary{cursor:pointer;list-style:none;font-weight:700;display:flex;justify-content:space-between;gap:15px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";color:var(--cyan);font-size:1.2rem}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list details p{color:var(--muted);font-size:.9rem;margin:12px 30px 0 0}
+.cta-band{padding:45px;border-radius:28px;text-align:center;border:1px solid var(--line);background:radial-gradient(ellipse at top,rgba(139,92,246,.22),transparent 65%),var(--surface)}
+.cta-band h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:0 0 12px}
+.cta-band p{color:var(--muted);max-width:570px;margin:0 auto 23px}
+footer{border-top:1px solid var(--line);padding:45px 0 25px;margin-top:80px;background:rgba(5,5,13,.4)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.footer-brand p{max-width:280px;color:var(--muted);font-size:.86rem}
+.footer-col h4{font-size:.85rem;margin:0 0 14px;letter-spacing:0}
+.footer-col a{display:block;color:var(--muted);text-decoration:none;font-size:.84rem;margin:9px 0}
+.footer-col a:hover{color:var(--cyan)}
+.socials{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;color:var(--muted);font-size:.84rem}
+.info{max-width:760px}.info p,.info li{color:var(--muted)}.info a{color:var(--cyan)}.info h1{font-size:clamp(2rem,5vw,3rem)}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);margin-top:32px;padding-top:20px;color:var(--muted);font-size:.77rem}
+#page{padding:45px 0 70px;min-height:65vh}
+.back-link{display:inline-flex;color:var(--cyan);text-decoration:none;font-weight:700;font-size:.9rem;margin-bottom:24px}
+.course-detail-head{padding:32px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(120deg,rgba(91,33,182,.22),rgba(14,116,144,.13));margin-bottom:30px}
+.course-detail-head h1{font-size:clamp(2rem,4vw,3.3rem);margin:14px 0 10px}
+.course-detail-head p{color:var(--muted);max-width:700px;margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+.tabs button{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--muted);padding:11px 18px;border-radius:99px;cursor:pointer;font-weight:700}
+.tabs button[aria-pressed="true"]{background:var(--gradient);color:#101020;border-color:transparent}
+.cols{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.8fr);gap:28px;align-items:start}
+.detail-main,.purchase-card{border:1px solid var(--line);border-radius:22px;background:rgba(17,17,34,.8);padding:26px}
+.detail-main h3{margin:24px 0 9px;font-size:1.08rem}
+.detail-main h3:first-child{margin-top:0}
+.detail-main p,.detail-main li{color:var(--muted);font-size:.92rem}
+.detail-main ul{padding-left:20px}
+.detail-main details{border:1px solid var(--line);border-radius:13px;padding:15px;margin:10px 0;background:rgba(255,255,255,.02)}
+.detail-main summary{font-weight:700;cursor:pointer}
+.purchase-card{position:sticky;top:100px}
+.purchase-card .price{font:800 2rem Sora,sans-serif;margin:7px 0 15px}
+.purchase-card p{color:var(--muted);font-size:.87rem}
+.purchase-card .btn{width:100%;margin-top:12px}
+.purchase-list{list-style:none;padding:0!important;margin:17px 0}
+.purchase-list li{padding:9px 0;border-bottom:1px solid var(--line);font-size:.84rem;color:var(--soft)}
+.purchase-list li::before{content:"✓";color:var(--green);margin-right:9px}
+dialog{width:min(440px,calc(100% - 30px));border:1px solid var(--line);border-radius:22px;padding:26px;background:#17172d;color:var(--text);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(5px)}
+dialog h3{margin:0 0 10px}
+dialog p{color:var(--muted);margin:0 0 20px}
+.dialog-actions{display:flex;justify-content:flex-end}
+.notice{border:1px solid rgba(103,232,249,.25);background:rgba(103,232,249,.07);color:#d9fbff;border-radius:14px;padding:14px;font-size:.84rem;margin-top:18px}
+[hidden]{display:none!important}
+@media(max-width:900px){
+ .hero-grid{grid-template-columns:1fr;gap:25px}.hero{padding-top:75px}.hero-visual{min-height:340px}
+ .course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .footer-grid{grid-template-columns:1.3fr 1fr 1fr}
+ .footer-brand{grid-column:1/-1}
+}
+@media(max-width:680px){
+ .wrap{width:min(var(--max),calc(100% - 30px))}
+ .nav{min-height:68px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#101020;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
+ .nav-links.open{display:flex}.btn.menu-signin{display:inline-flex}.nav-actions .btn{display:none}.menu-toggle{display:inline-flex;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:9px 12px}
+ .hero{padding:60px 0 45px}.hero-grid{gap:5px}h1{font-size:clamp(2.55rem,12vw,4rem)}
+ .hero-visual{min-height:310px}.learning-card{width:min(92%,390px);padding:16px}.preview-art{height:155px}.float-tag.one{left:-2px;top:22px}.float-tag.two{right:-2px;bottom:18px}
+ .section{padding:58px 0}.section-head{display:block}.section-head .text-link{display:inline-block;margin-top:16px}
+ .course-grid,.value-grid,.steps{grid-template-columns:1fr}
+ .course-art{height:160px}.course-content p{min-height:0}
+ .project-panel,.earn,.faq-grid{grid-template-columns:1fr}
+ .project-panel{padding:25px}.project-stack{max-width:430px;width:100%;margin:auto}
+ .earn{padding:24px}.faq-grid{gap:20px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}
+ .footer-bottom{flex-direction:column}
+ .cols{grid-template-columns:1fr}.purchase-card{position:static;order:-1}
+ .course-detail-head{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* INTERACTIVE ATMOSPHERE + SCROLL STORY */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.72}
+#cursorGlow{position:fixed;left:0;top:0;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;background:radial-gradient(circle,rgba(139,92,246,.17),rgba(34,211,238,.055) 35%,transparent 70%);transition:opacity .25s}
+#scrollProgress{position:fixed;z-index:80;left:0;top:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#a78bfa,#67e8f9,#f0abfc);box-shadow:0 0 14px rgba(103,232,249,.55)}
+.btn,.filter,.tabs button{will-change:transform}
+.course-card,.value-card,.step,.project-tile,.learning-card{transform-style:preserve-3d;will-change:transform}
+.course-card::after,.value-card::after,.step::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(250px circle at var(--mx,50%) var(--my,50%),rgba(103,232,249,.12),transparent 72%)}
+.course-card,.value-card,.step{position:relative;overflow:hidden}
+.course-card:hover::after,.value-card:hover::after,.step:hover::after{opacity:1}
+.btn,.filter,.tabs button{transition:transform .18s ease,box-shadow .2s,border-color .2s,background .2s}
+.btn:hover{box-shadow:0 12px 34px rgba(103,232,249,.18)}
+/* A pinned, cinematic product-style story: the page holds while the panels move. */
+.scroll-story{position:relative;height:340vh;margin:15px 0 30px}
+.story-sticky{position:sticky;top:76px;height:calc(100svh - 76px);min-height:590px;display:grid;grid-template-columns:.78fr 1.22fr;gap:35px;align-items:center;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 70% 45%,rgba(91,33,182,.16),transparent 55%),linear-gradient(110deg,rgba(9,9,20,.96),rgba(13,13,28,.88))}
+.story-copy{position:relative;z-index:2;padding:35px 0 35px max(22px,calc((100vw - var(--max))/2));}
+.story-copy h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:12px 0 17px}
+.story-copy p{color:var(--muted);max-width:390px}
+.story-step-label{color:var(--cyan);font-size:.76rem;letter-spacing:.14em;font-weight:800;text-transform:uppercase}
+.story-count{display:flex;align-items:center;gap:10px;margin-top:28px;color:var(--muted);font-size:.8rem}
+.story-count b{color:var(--text);font:700 1.1rem Sora,sans-serif}
+.story-progress{width:110px;height:3px;background:#34334c;border-radius:9px;overflow:hidden}
+.story-progress i{display:block;width:25%;height:100%;background:var(--gradient);transition:width .25s}
+.story-stage{height:100%;position:relative;display:grid;place-items:center;perspective:1100px}
+.story-halo{position:absolute;width:min(65vw,650px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.22),rgba(34,211,238,.07) 42%,transparent 70%);filter:blur(8px)}
+.story-panel{position:absolute;width:min(72%,560px);min-height:340px;padding:30px;border:1px solid rgba(205,197,255,.23);border-radius:28px;background:linear-gradient(145deg,rgba(35,31,68,.96),rgba(13,20,38,.96));box-shadow:0 35px 100px rgba(0,0,0,.45);opacity:0;transform:translate3d(100px,80px,-220px) rotateY(-24deg) rotateZ(8deg) scale(.78);transition:opacity .35s,transform .75s cubic-bezier(.2,.75,.2,1);pointer-events:none;overflow:hidden}
+.story-panel::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.07),transparent 42%)}
+.story-panel.active{opacity:1;transform:translate3d(0,0,0) rotateY(0) rotateZ(0) scale(1);pointer-events:auto}
+.story-panel.exit-left{opacity:0;transform:translate3d(-130px,-55px,-160px) rotateY(24deg) rotateZ(-8deg) scale(.82)}
+.story-panel.exit-right{opacity:0;transform:translate3d(130px,65px,-180px) rotateY(-25deg) rotateZ(9deg) scale(.82)}
+.story-panel .panel-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.75rem;margin-bottom:35px}
+.story-panel .panel-tag{border:1px solid rgba(103,232,249,.3);color:var(--cyan);padding:6px 10px;border-radius:99px;font-size:.68rem;font-weight:800}
+.story-panel h3{font-size:clamp(1.65rem,3.2vw,2.5rem);line-height:1.13;max-width:410px;margin:0 0 14px}
+.story-panel p{color:var(--muted);max-width:410px;margin:0}
+.panel-orbit{position:absolute;width:185px;height:185px;right:22px;bottom:-36px;border:1px solid rgba(255,255,255,.24);border-radius:50%;box-shadow:0 0 55px rgba(103,232,249,.12)}
+.panel-orbit::before,.panel-orbit::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.18);border-radius:50%;inset:20px}
+.panel-orbit::after{inset:48px;background:linear-gradient(135deg,rgba(167,139,250,.8),rgba(103,232,249,.24));box-shadow:0 0 50px rgba(167,139,250,.25)}
+.story-panel:nth-of-type(3) .panel-orbit::after{background:linear-gradient(135deg,#ec4899,#8b5cf6)}
+.story-panel:nth-of-type(4) .panel-orbit::after{background:linear-gradient(135deg,#22c55e,#06b6d4)}
+.story-panel:nth-of-type(5) .panel-orbit::after{background:linear-gradient(135deg,#f59e0b,#ec4899)}
+.story-hint{position:absolute;bottom:28px;right:35px;color:var(--muted);font-size:.72rem;letter-spacing:.06em}
+.story-hint span{color:var(--cyan);font-size:1rem;margin-right:7px}
+@media(max-width:850px){
+ .story-sticky{grid-template-columns:1fr;gap:0;align-content:center;padding:25px 0}
+ .story-copy{padding:15px 25px 0}.story-copy h2{max-width:650px}.story-copy p{max-width:600px}
+ .story-stage{min-height:390px}.story-panel{width:min(82%,560px);min-height:290px;padding:24px}
+ .story-hint{bottom:12px;right:20px}
+}
+@media(max-width:600px){
+ #cursorGlow{display:none}.scroll-story{height:300vh}
+ .story-sticky{top:68px;height:calc(100svh - 68px);min-height:610px}
+ .story-copy{padding:8px 20px 0}.story-copy h2{font-size:2rem;margin:8px 0}
+ .story-copy p{font-size:.86rem;line-height:1.5;margin:0}
+ .story-count{margin-top:12px}
+ .story-stage{min-height:340px}
+ .story-panel{width:calc(100% - 38px);min-height:260px;padding:20px;border-radius:22px}
+ .story-panel .panel-top{margin-bottom:22px}
+ .story-panel h3{font-size:1.55rem}
+ .panel-orbit{width:125px;height:125px;right:10px;bottom:-28px}
+ .story-hint{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #fx,#cursorGlow{display:none!important}
+ .story-panel{transition:none;transform:none!important}
+ .story-panel:not(.active){display:none}
+}
+
+
+/* project previews */
+.project-panel{grid-template-columns:.85fr 1.15fr}
+.project-tile{flex-direction:column;align-items:stretch;justify-content:flex-start;text-decoration:none;min-width:0;transition:transform .25s,filter .25s}
+.project-tile:hover{transform:translateY(-6px);filter:brightness(1.12)}
+.project-tile small{font:500 .75rem "DM Sans",sans-serif;letter-spacing:0;opacity:.85}
+.mock{height:128px;margin-bottom:14px;padding:12px;border-radius:12px;background:rgba(10,10,24,.55);display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden}
+.mock i,.mock em,.mock u,.mock span{display:block;font-style:normal;text-decoration:none}
+.m-brand{display:flex;align-items:center;gap:10px}
+.mock .m-logo{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:50% 50% 50% 8px;background:#fde68a;color:#4c1d95;font-size:1.5rem}
+.m-name{font-size:1rem;letter-spacing:.12em;line-height:1.2}.m-name em{font:500 .7rem "DM Sans",sans-serif;letter-spacing:0;opacity:.7}
+.m-sw{display:flex;gap:6px}.m-sw i{flex:1;height:24px;border-radius:6px;background:#fde68a}.m-sw i:nth-child(2){background:#f472b6}.m-sw i:nth-child(3){background:#8b5cf6}.m-sw i:nth-child(4){background:#f8fafc}
+.m-screen{position:relative;flex:1;border-radius:8px;background:linear-gradient(160deg,#f97316,#7c3aed 60%,#0f172a)}
+.mock .m-play{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#111;font-size:.75rem}
+.mock .m-cap{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);white-space:nowrap;font-size:.65rem;background:#000a;padding:1px 8px;border-radius:5px}
+.m-time{position:relative;display:flex;gap:3px;height:16px}.m-time i{flex:2;border-radius:4px;background:#67e8f9}.m-time i:nth-child(2){flex:3;background:#c4b5fd}.m-time i:nth-child(3){background:#f0abfc}
+.m-time u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff;animation:playhead 4s linear infinite}
+@keyframes playhead{from{left:0}to{left:100%}}
+.m-win{height:100%;display:flex;flex-direction:column;gap:8px}
+.m-bar{display:flex;gap:4px}.m-bar i{width:7px;height:7px;border-radius:50%;background:#fff8}
+.m-hero{flex:1;border-radius:8px;padding:9px;background:linear-gradient(120deg,#134e4a,#0369a1)}
+.m-hero span{height:6px;width:70%;margin-bottom:5px;border-radius:4px;background:#fff}.m-hero span+span{width:45%;opacity:.55}.m-hero em{width:34px;height:10px;border-radius:9px;background:#bef264}
+.m-cards{display:flex;gap:6px}.m-cards i{flex:1;height:24px;border-radius:6px;background:#ffffff2e}
+.m-grid{height:100%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:6px}
+.m-grid i{border-radius:7px;background:linear-gradient(135deg,#fde047,#f97316)}
+.m-grid i:nth-child(1){grid-row:span 2;background:radial-gradient(circle at 50% 35%,#fef3c7 0 18%,transparent 19%),linear-gradient(#fb7185,#6d28d9)}
+.m-grid i:nth-child(3){background:radial-gradient(circle,#fff 0 30%,#0ea5e9 31%)}
+.m-grid i:nth-child(4){background:repeating-linear-gradient(45deg,#a7f3d0 0 6px,#047857 6px 12px)}
+.m-grid i:nth-child(5){background:linear-gradient(135deg,#f0abfc,#4338ca)}
+@media(max-width:900px){.project-panel{grid-template-columns:1fr}}
+@media(max-width:480px){.project-stack{grid-template-columns:1fr;transform:none}.project-stack .project-tile:nth-child(n){margin-top:0}}
+</style>
+</head>
+<body>
+<div id="scrollProgress" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="cursorGlow" aria-hidden="true"></div>
+<div class="announcement" id="announcement"><strong>EDVANTA</strong> · Where Ambition Ascends</div>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="EDVANTA home"><span class="brand-mark">✦</span> EDVANTA</a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#courses">Courses</a><a href="#why">Why EDVANTA</a><a href="#how">How it works</a><a href="#resell">Reseller programme</a><a href="#faq">FAQ</a><button class="btn secondary small menu-signin" type="button" data-soon="Student sign in">Sign in</button>
+    </nav>
+    <div class="nav-actions"><button class="btn secondary small" type="button" data-soon="Student sign in">Sign in</button><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div>
+  </div>
+</header>
+
+<div id="homeView">
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow"><span class="eyebrow-dot"></span> PRACTICAL LEARNING, MADE ACCESSIBLE</div>
+   <h1>Where ambition<br><span class="gradient-text">ascends.</span></h1>
+   <p class="hero-copy">Quality education should be within everyone’s reach. EDVANTA offers affordable courses taught by professionals, with recorded video lessons and notes in English.</p>
+   <div class="hero-actions"><a class="btn" href="#courses">Explore courses <span aria-hidden="true">→</span></a><a class="btn secondary" href="#how">See how it works</a></div>
+   <div class="hero-proof"><span><b class="check">✓</b> Recorded videos and notes</span><span><b class="check">✓</b> Project-focused lessons</span><span><b class="check">✓</b> Beginner-friendly paths</span></div>
+  </div>
+  <div class="hero-visual" aria-label="Illustration of a learning progress dashboard">
+   <div class="visual-orb"></div><div class="float-tag one">✦ Learn by doing</div>
+   <div class="learning-card">
+    <div class="learning-top"><span>YOUR LEARNING SPACE</span><span class="live-pill">● YOUR NEXT STEP</span></div>
+    <div class="preview-art"><div class="art-shape"></div><div class="art-label">Create.<br>Practice.<br>Grow.</div></div>
+    <div class="progress-row"><strong>Build your next skill</strong><span>Keep going</span></div>
+    <div class="progress"><i></i></div>
+    <div class="mini-stats"><div class="mini-stat"><b>07</b><small>Courses</small></div><div class="mini-stat"><b>3 levels</b><small>Per course</small></div><div class="mini-stat"><b>1 goal</b><small>Keep building</small></div></div>
+   </div><div class="float-tag two">↗ Turn ideas into projects</div>
+  </div>
+ </div>
+</section>
+
+
+<section class="scroll-story" id="experience" aria-label="The EDVANTA learning experience">
+ <div class="story-sticky">
+  <div class="story-copy">
+   <div class="kicker">SCROLL TO EXPLORE</div>
+   <div class="story-step-label" id="storyLabel">01 / START WITH CURIOSITY</div>
+   <h2 id="storyHeading">A skill is just<br><span class="gradient-text">the beginning.</span></h2>
+   <p id="storyDescription">The best learning experience makes you want to explore, experiment and see what you can create next.</p>
+   <div class="story-count"><b id="storyNumber">01</b><div class="story-progress"><i id="storyProgressFill"></i></div><span>04</span></div>
+  </div>
+  <div class="story-stage">
+   <div class="story-halo"></div>
+   <article class="story-panel active">
+    <div class="panel-top"><span>EDVANTA / 01</span><span class="panel-tag">DISCOVER</span></div>
+    <h3>Find the skill that sparks something.</h3><p>Explore creative and technical paths, then choose a starting point that fits your goals.</p><div class="panel-orbit"></div>
+   </article>
+   <article class="story-panel">
+    <div class="panel-top"><span>EDVANTA / 02</span><span class="panel-tag">LEARN</span></div>
+    <h3>Build your understanding, one layer at a time.</h3><p>Follow a clear structure that takes you from the fundamentals towards confident practice.</p><div class="panel-orbit"></div>
+   </article>
+   <article class="story-panel">
+    <div class="panel-top"><span>EDVANTA / 03</span><span class="panel-tag">CREATE</span></div>
+    <h3>Turn the lesson into something real.</h3><p>Use each new concept to make designs, edit videos or build something that works.</p><div class="panel-orbit"></div>
+   </article>
+   <article class="story-panel">
+    <div class="panel-top"><span>EDVANTA / 04</span><span class="panel-tag">GROW</span></div>
+    <h3>Keep your momentum. Make the next thing better.</h3><p>Every project gives you a base to improve, experiment and take on a bigger challenge.</p><div class="panel-orbit"></div>
+   </article>
+   <div class="story-hint"><span>↕</span> KEEP SCROLLING TO MOVE THROUGH THE STORY</div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="courses">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">FIND YOUR STARTING POINT</div><h2>Skills worth learning.</h2><p class="section-intro">Choose a subject, find the right level and work towards a practical project you can be proud of.</p></div></div>
+  <div class="course-tools">
+   <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="courseSearch" type="search" placeholder="Search courses..." aria-label="Search courses"></label>
+   <div class="filters" role="group" aria-label="Filter courses"><button class="filter" data-filter="all" aria-pressed="true">All courses</button><button class="filter" data-filter="creative" aria-pressed="false">Creative</button><button class="filter" data-filter="technology" aria-pressed="false">Technology</button><button class="filter" data-filter="academic" aria-pressed="false">School</button><button class="filter" data-filter="finance" aria-pressed="false">Finance</button></div>
+  </div>
+  <div class="course-grid" id="courseList"></div>
+ </div>
+</section>
+
+<section class="section" id="why">
+ <div class="wrap">
+  <div class="kicker">A BETTER WAY TO GET STARTED</div><h2>Learn with a clear purpose.</h2><p class="section-intro">A course should do more than fill your screen with videos. It should help you understand, practise and make progress.</p>
+  <div class="value-grid">
+   <article class="value-card"><div class="value-icon">◎</div><h3>Clear learning paths</h3><p>Move from the fundamentals towards more advanced skills with a structured progression.</p></article>
+   <article class="value-card"><div class="value-icon">✧</div><h3>Practical projects</h3><p>Use what you learn to create tangible work, not just collect lesson-completion ticks.</p></article>
+   <article class="value-card"><div class="value-icon">↗</div><h3>Learn on your schedule</h3><p>Watch recorded lessons and read the notes whenever it suits you during your month of access.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="wrap cta-band"><div class="kicker">OUR MISSION</div><h2>Education that everyone can reach.</h2><p>We believe ambition should never be held back by cost. EDVANTA exists to make quality, practical learning affordable and open to every student.</p><p>Founded and led by <strong>Akaaljot Singh Tiwana</strong>, with a team of working professionals.</p></div>
+</section>
+
+<section class="section" id="how">
+ <div class="wrap">
+  <div class="kicker">SIMPLE BY DESIGN</div><h2>From curious to capable.</h2><p class="section-intro">A straightforward path to help you choose what to learn and put it into practice.</p>
+  <div class="steps" style="margin-top:30px">
+   <article class="step"><div class="step-number">01</div><h3>Choose your course</h3><p>Explore the topics, compare learning levels and check the course outline before deciding.</p></article>
+   <article class="step"><div class="step-number">02</div><h3>Learn the fundamentals</h3><p>Follow the lessons, practise each concept and build confidence as you progress.</p></article>
+   <article class="step"><div class="step-number">03</div><h3>Create a project</h3><p>Bring your new skills together in a practical project that demonstrates what you learned.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap project-panel">
+  <div><div class="kicker">LESSONS THAT LEAD SOMEWHERE</div><h2>Don't just watch.<br><span class="gradient-text">Make something.</span></h2><p>Each course level includes a final project brief, giving your learning a clear destination. Explore the course outlines to see what you could create.</p><a class="btn" href="#courses">Find a project to build →</a></div>
+  <div class="project-stack"><a class="project-tile" href="#course/1"><div class="mock" aria-hidden="true"><div class="m-brand"><span class="m-logo">N</span><span class="m-name">NOVA<em>coffee co.</em></span></div><div class="m-sw"><i></i><i></i><i></i><i></i></div></div><b>Brand identity</b><small>Graphic Design →</small></a><a class="project-tile" href="#course/2"><div class="mock" aria-hidden="true"><div class="m-screen"><span class="m-play">▶</span><span class="m-cap">Wait for it…</span></div><div class="m-time"><i></i><i></i><i></i><u></u></div></div><b>Short-form video</b><small>Video Editing →</small></a><a class="project-tile" href="#course/3"><div class="mock" aria-hidden="true"><div class="m-win"><div class="m-bar"><i></i><i></i><i></i></div><div class="m-hero"><span></span><span></span><em></em></div><div class="m-cards"><i></i><i></i><i></i></div></div></div><b>Personal website</b><small>Web Development →</small></a><a class="project-tile" href="#course/1"><div class="mock" aria-hidden="true"><div class="m-grid"><i></i><i></i><i></i><i></i><i></i></div></div><b>Creative portfolio</b><small>Graphic Design →</small></a></div>
+ </div>
+</section>
+
+<section class="section" id="resell">
+ <div class="wrap earn">
+  <div><div class="kicker">SHARE THE LEARNING</div><h2>Recommend EDVANTA.<br><span class="gradient-text">Earn 30% on eligible sales.</span></h2><p>Anyone can join. You earn 30% of each completed course sale made through your referral link, as points. 1 point = ₹1, and you can request a withdrawal at any time.</p><a class="btn" id="joinReseller" target="_blank" rel="noopener">Join as a reseller on WhatsApp →</a></div>
+  <div class="earn-box"><label for="salesRange">Example sales of a ₹999 course: <strong id="salesCount">10</strong></label><input type="range" id="salesRange" min="0" max="100" value="10"><div class="earn-value" id="commissionValue">₹2,997</div><div style="color:var(--muted);font-size:.8rem">Illustrative commission at 30%</div><p class="disclaimer">Example only. This is not a promise or guarantee of income. <a href="#terms">Terms apply</a>.</p></div>
+ </div>
+</section>
+
+<section class="section" id="faq">
+ <div class="wrap faq-grid">
+  <div><div class="kicker">GOOD TO KNOW</div><h2>Questions, answered.</h2><p class="section-intro">A few things to know while exploring EDVANTA.</p></div>
+  <div class="faq-list">
+   <details><summary>Are the courses suitable for beginners?</summary><p>Yes. Each course includes a Basic level intended for learners who are new to the subject. Check the individual course page for prerequisites and tools.</p></details>
+   <details><summary>How are the courses structured?</summary><p>Each course is divided into learning levels, modules and topics, with a final project described in the course outline.</p></details>
+   <details><summary>Do I need special software?</summary><p>Requirements vary by course. The course page lists the suggested tools and any relevant device requirements before you decide.</p></details>
+   <details><summary>How do I enrol?</summary><p>Open a course, choose your level and message us on WhatsApp. We will confirm availability and payment details.</p></details>
+   <details><summary>What do I get, and for how long?</summary><p>Recorded video lessons and notes, mainly in English, with one month of access.</p></details>
+   <details><summary>Can I get a refund?</summary><p>No. Course purchases are non-refundable. See the <a href="#refunds">refund policy</a>.</p></details>
+   <details><summary>How does the reseller programme work?</summary><p>Message us to join and get your referral code. You earn 30% of each completed sale as points (1 point = ₹1) and can request a withdrawal at any time.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap cta-band"><div class="kicker">YOUR NEXT STEP STARTS HERE</div><h2>Find a skill. Start building.</h2><p>Explore the course outlines and choose a learning path that matches what you want to create.</p><a class="btn" href="#courses">Explore EDVANTA courses →</a></div>
+</section>
+</main>
+</div>
+
+<main class="wrap" id="page" hidden></main>
+
+<footer>
+ <div class="wrap">
+  <div class="footer-grid">
+   <div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">✦</span> EDVANTA</a><p>Practical learning for people who want to turn curiosity into capability.</p></div>
+   <div class="footer-col"><h4>Explore</h4><a href="#courses">All courses</a><a href="#why">Why EDVANTA</a><a href="#how">How it works</a></div>
+   <div class="footer-col"><h4>Get involved</h4><a href="#resell">Reseller programme</a><a href="#faq">Frequently asked questions</a></div>
+   <div class="footer-col"><h4>Information</h4><a href="#contact">Contact us</a><a href="#refunds">Refund policy</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a></div>
+  </div>
+  <div class="socials" id="socials"></div>
+  <div class="footer-bottom"><span>© <span id="year"></span> EDVANTA. All rights reserved.</span><span>Built around learning by doing.</span></div>
+ </div>
+</footer>
+
+<dialog id="noticeDialog"><h3 id="dialogTitle">Coming soon</h3><p id="dialogMessage">This feature is not available in this preview yet.</p><div class="dialog-actions"><form method="dialog"><button class="btn" type="submit">Got it</button></form></div></dialog>
+
+<script>
+// ===== YOUR DETAILS =====
+const PHONE="918427855075", EMAIL="0tiwana22@gmail.com";
+// Paste your social links between the quotes
+const SOCIAL={Instagram:"",YouTube:"",LinkedIn:""};
+const wa=text=>`https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+
+const courses=[
+ {
+  "name": "Artificial Intelligence",
+  "about": "Understand AI and use it well in study and work.",
+  "tools": "A web browser and free AI tools. Advanced also uses Python.",
+  "category": "technology",
+  "theme": "ai",
+  "symbol": "✺",
+  "levels": [
+   {
+    "price": 799,
+    "time": "1 month",
+    "who": "Complete beginners curious about AI.",
+    "learn": [
+     "Explain what AI can and cannot do",
+     "Write clear prompts",
+     "Check AI answers for mistakes"
+    ],
+    "modules": [
+     [
+      "AI basics",
+      [
+       "What AI is",
+       "Everyday examples",
+       "Limits and risks"
+      ]
+     ],
+     [
+      "Prompting",
+      [
+       "Clear instructions",
+       "Giving context",
+       "Improving answers"
+      ]
+     ],
+     [
+      "Using AI well",
+      [
+       "Study help",
+       "Writing and research",
+       "Fact-checking"
+      ]
+     ]
+    ],
+    "project": "A personal AI study or work assistant guide."
+   },
+   {
+    "price": 1499,
+    "time": "1 month",
+    "who": "Learners who already use AI tools.",
+    "learn": [
+     "Build repeatable AI workflows",
+     "Create content with AI",
+     "Use AI responsibly"
+    ],
+    "modules": [
+     [
+      "Workflows",
+      [
+       "Breaking down tasks",
+       "Prompt templates",
+       "Chaining steps"
+      ]
+     ],
+     [
+      "Creation",
+      [
+       "Text",
+       "Images",
+       "Presentations"
+      ]
+     ],
+     [
+      "Responsibility",
+      [
+       "Privacy",
+       "Bias",
+       "Copyright"
+      ]
+     ]
+    ],
+    "project": "An AI workflow that saves time on a real task."
+   },
+   {
+    "price": 2499,
+    "time": "1 month",
+    "who": "Learners ready to start coding with AI.",
+    "learn": [
+     "Write basic Python",
+     "Call an AI model from code",
+     "Build a simple chatbot"
+    ],
+    "modules": [
+     [
+      "Python",
+      [
+       "Variables",
+       "Functions",
+       "Libraries"
+      ]
+     ],
+     [
+      "AI in code",
+      [
+       "APIs",
+       "Keeping keys safe",
+       "Handling replies"
+      ]
+     ],
+     [
+      "Chatbot",
+      [
+       "Design",
+       "Building",
+       "Testing"
+      ]
+     ]
+    ],
+    "project": "A simple working chatbot."
+   }
+  ]
+ },
+ {
+  "name": "Graphic Design",
+  "about": "Make posters and social posts that look professional.",
+  "tools": "Canva and Photopea (both have free options)",
+  "category": "creative",
+  "theme": "design",
+  "symbol": "✳",
+  "levels": [
+   {
+    "price": 499,
+    "time": "1 month",
+    "who": "Complete beginners who have never designed anything.",
+    "learn": [
+     "Choose colours that work together",
+     "Pair fonts so text is easy to read",
+     "Arrange a clean layout"
+    ],
+    "modules": [
+     [
+      "Design basics",
+      [
+       "What makes a design work",
+       "Colour",
+       "Fonts"
+      ]
+     ],
+     [
+      "Layouts",
+      [
+       "Alignment and spacing",
+       "Visual hierarchy",
+       "Using images"
+      ]
+     ],
+     [
+      "Your first designs",
+      [
+       "Social media post",
+       "Event poster",
+       "Exporting your work"
+      ]
+     ]
+    ],
+    "project": "A poster and three social media posts."
+   },
+   {
+    "price": 999,
+    "time": "1 month",
+    "who": "Learners who know the basics and want to design for brands.",
+    "learn": [
+     "Build a simple brand kit",
+     "Edit and cut out photos",
+     "Keep a set of posts consistent"
+    ],
+    "modules": [
+     [
+      "Branding",
+      [
+       "Brand personality",
+       "Logo basics",
+       "Brand colours and fonts"
+      ]
+     ],
+     [
+      "Photo editing",
+      [
+       "Layers and masks",
+       "Background removal",
+       "Colour adjustments"
+      ]
+     ],
+     [
+      "Content sets",
+      [
+       "Carousels",
+       "Thumbnails",
+       "Reusable templates"
+      ]
+     ]
+    ],
+    "project": "A brand kit and a nine-post set for a sample business."
+   },
+   {
+    "price": 1999,
+    "time": "1 month",
+    "who": "Designers who want to start taking client work.",
+    "learn": [
+     "Design a flexible logo system",
+     "Turn a client brief into a design",
+     "Present a portfolio"
+    ],
+    "modules": [
+     [
+      "Identity design",
+      [
+       "Research and sketches",
+       "Logo variations",
+       "Brand guidelines"
+      ]
+     ],
+     [
+      "Client work",
+      [
+       "Reading a brief",
+       "Feedback and revisions",
+       "Pricing your work"
+      ]
+     ],
+     [
+      "Portfolio",
+      [
+       "Choosing your best work",
+       "Writing case studies",
+       "Publishing online"
+      ]
+     ]
+    ],
+    "project": "A full brand identity and a portfolio with three case studies."
+   }
+  ]
+ },
+ {
+  "name": "Video Editing",
+  "about": "Edit short videos people actually watch.",
+  "tools": "DaVinci Resolve (free version) on a computer. Check that your computer can run it.",
+  "category": "creative",
+  "theme": "video",
+  "symbol": "▶",
+  "levels": [
+   {
+    "price": 799,
+    "time": "1 month",
+    "who": "Complete beginners who want to edit their own videos.",
+    "learn": [
+     "Cut a video so it keeps moving",
+     "Add captions and music",
+     "Export for social media"
+    ],
+    "modules": [
+     [
+      "Getting started",
+      [
+       "The editing screen",
+       "Importing clips",
+       "The timeline"
+      ]
+     ],
+     [
+      "Editing",
+      [
+       "Cuts and trimming",
+       "Pacing",
+       "Adding text and captions"
+      ]
+     ],
+     [
+      "Finishing",
+      [
+       "Cleaning up audio",
+       "Using music legally",
+       "Export settings"
+      ]
+     ]
+    ],
+    "project": "A 60-second video with captions and music."
+   },
+   {
+    "price": 1499,
+    "time": "1 month",
+    "who": "Editors who can cut clips and want a polished style.",
+    "learn": [
+     "Use transitions with purpose",
+     "Fix colour problems",
+     "Tell a story in under a minute"
+    ],
+    "modules": [
+     [
+      "Motion",
+      [
+       "Transitions",
+       "Zooms and keyframes",
+       "Speed changes"
+      ]
+     ],
+     [
+      "Colour",
+      [
+       "Exposure",
+       "White balance",
+       "Matching shots"
+      ]
+     ],
+     [
+      "Short-form storytelling",
+      [
+       "Hooks",
+       "Structure",
+       "B-roll"
+      ]
+     ]
+    ],
+    "project": "Three short videos in one consistent style."
+   },
+   {
+    "price": 2499,
+    "time": "1 month",
+    "who": "Editors preparing for paid projects.",
+    "learn": [
+     "Create animated titles",
+     "Grade footage for a mood",
+     "Manage a client project"
+    ],
+    "modules": [
+     [
+      "Motion graphics",
+      [
+       "Animated titles",
+       "Lower thirds",
+       "Basic compositing"
+      ]
+     ],
+     [
+      "Colour grading",
+      [
+       "Reading scopes",
+       "Building a look",
+       "Skin tones"
+      ]
+     ],
+     [
+      "Client projects",
+      [
+       "The brief",
+       "Revisions",
+       "Delivery and showreel"
+      ]
+     ]
+    ],
+    "project": "A client-style brand video and a showreel."
+   }
+  ]
+ },
+ {
+  "name": "Web Development",
+  "about": "Build and publish your first website.",
+  "tools": "VS Code, a web browser and GitHub (free options)",
+  "category": "technology",
+  "theme": "web",
+  "symbol": "⌘",
+  "levels": [
+   {
+    "price": 999,
+    "time": "1 month",
+    "who": "Complete beginners with no coding experience.",
+    "learn": [
+     "Structure a page with HTML",
+     "Style it with CSS",
+     "Put it online"
+    ],
+    "modules": [
+     [
+      "HTML",
+      [
+       "Tags and structure",
+       "Links and images",
+       "Forms"
+      ]
+     ],
+     [
+      "CSS",
+      [
+       "Colours and fonts",
+       "Box model",
+       "Flexbox"
+      ]
+     ],
+     [
+      "Going online",
+      [
+       "Files and folders",
+       "GitHub Pages",
+       "Testing your site"
+      ]
+     ]
+    ],
+    "project": "A personal website that is live on the internet."
+   },
+   {
+    "price": 1999,
+    "time": "1 month",
+    "who": "Learners comfortable with HTML and CSS.",
+    "learn": [
+     "Write JavaScript",
+     "Make pages work on phones",
+     "React to clicks and typing"
+    ],
+    "modules": [
+     [
+      "JavaScript",
+      [
+       "Variables and functions",
+       "Arrays and objects",
+       "Loops and conditions"
+      ]
+     ],
+     [
+      "Responsive design",
+      [
+       "Media queries",
+       "CSS Grid",
+       "Mobile-first layouts"
+      ]
+     ],
+     [
+      "Interactivity",
+      [
+       "Events",
+       "Changing the page",
+       "Loading data"
+      ]
+     ]
+    ],
+    "project": "A responsive, interactive website for a sample business."
+   },
+   {
+    "price": 3499,
+    "time": "1 month",
+    "who": "Learners who know JavaScript and want to build web apps.",
+    "learn": [
+     "Store data in a database",
+     "Add user sign-up and login",
+     "Plan and launch a full project"
+    ],
+    "modules": [
+     [
+      "Databases",
+      [
+       "Tables",
+       "Reading and saving data",
+       "Access rules"
+      ]
+     ],
+     [
+      "User accounts",
+      [
+       "Sign-up and login",
+       "Protected pages",
+       "Keeping data safe"
+      ]
+     ],
+     [
+      "Full project",
+      [
+       "Planning",
+       "Building",
+       "Testing and launch"
+      ]
+     ]
+    ],
+    "project": "A working web app with user accounts and a database."
+   }
+  ]
+ },
+ {
+  "name": "School Science and Maths (PCMB)",
+  "about": "Physics, Chemistry, Maths and Biology for Class 11 and 12.",
+  "tools": "Notebook, textbooks and the course notes",
+  "category": "academic",
+  "theme": "school",
+  "symbol": "∑",
+  "levels": [
+   {
+    "price": 999,
+    "time": "1 month",
+    "who": "Class 11 students building their foundation.",
+    "learn": [
+     "Understand core Class 11 ideas",
+     "Solve standard questions",
+     "Revise with notes"
+    ],
+    "modules": [
+     [
+      "Physics",
+      [
+       "Units and motion",
+       "Laws of motion",
+       "Work and energy"
+      ]
+     ],
+     [
+      "Chemistry",
+      [
+       "Mole concept",
+       "Atomic structure",
+       "Chemical bonding"
+      ]
+     ],
+     [
+      "Maths",
+      [
+       "Sets and functions",
+       "Trigonometry",
+       "Straight lines"
+      ]
+     ],
+     [
+      "Biology",
+      [
+       "Cell structure",
+       "Biomolecules",
+       "Plant and animal kingdoms"
+      ]
+     ]
+    ],
+    "project": "A practice test in each subject."
+   },
+   {
+    "price": 1499,
+    "time": "1 month",
+    "who": "Class 12 students.",
+    "learn": [
+     "Understand core Class 12 ideas",
+     "Practise numericals",
+     "Write clearer answers"
+    ],
+    "modules": [
+     [
+      "Physics",
+      [
+       "Electrostatics",
+       "Current electricity",
+       "Optics"
+      ]
+     ],
+     [
+      "Chemistry",
+      [
+       "Solutions",
+       "Electrochemistry",
+       "Organic basics"
+      ]
+     ],
+     [
+      "Maths",
+      [
+       "Matrices",
+       "Calculus",
+       "Probability"
+      ]
+     ],
+     [
+      "Biology",
+      [
+       "Reproduction",
+       "Genetics",
+       "Ecology"
+      ]
+     ]
+    ],
+    "project": "A chapter-wise test set in each subject."
+   },
+   {
+    "price": 1999,
+    "time": "1 month",
+    "who": "Class 12 students preparing for exams.",
+    "learn": [
+     "Revise key chapters",
+     "Practise under time limits",
+     "Find and fix weak areas"
+    ],
+    "modules": [
+     [
+      "Physics",
+      [
+       "Key revision",
+       "Numerical practice",
+       "Mock paper"
+      ]
+     ],
+     [
+      "Chemistry",
+      [
+       "Key revision",
+       "Reaction practice",
+       "Mock paper"
+      ]
+     ],
+     [
+      "Maths",
+      [
+       "Key revision",
+       "Problem practice",
+       "Mock paper"
+      ]
+     ],
+     [
+      "Biology",
+      [
+       "Key revision",
+       "Diagram practice",
+       "Mock paper"
+      ]
+     ]
+    ],
+    "project": "Full-length mock papers."
+   }
+  ]
+ },
+ {
+  "name": "Computers",
+  "about": "Build confidence with computers, from basics to coding.",
+  "tools": "A computer with a web browser and an office suite",
+  "category": "technology",
+  "theme": "computers",
+  "symbol": "▣",
+  "levels": [
+   {
+    "price": 399,
+    "time": "1 month",
+    "who": "People new to computers.",
+    "learn": [
+     "Manage files",
+     "Write documents",
+     "Use the internet safely"
+    ],
+    "modules": [
+     [
+      "Basics",
+      [
+       "Parts of a computer",
+       "Files and folders",
+       "Settings"
+      ]
+     ],
+     [
+      "Documents",
+      [
+       "Typing",
+       "Formatting",
+       "Presentations"
+      ]
+     ],
+     [
+      "Internet",
+      [
+       "Email",
+       "Searching",
+       "Staying safe"
+      ]
+     ]
+    ],
+    "project": "A formatted document and a short presentation."
+   },
+   {
+    "price": 799,
+    "time": "1 month",
+    "who": "Learners comfortable with the basics.",
+    "learn": [
+     "Use spreadsheets",
+     "Write formulas",
+     "Make charts"
+    ],
+    "modules": [
+     [
+      "Spreadsheets",
+      [
+       "Cells and tables",
+       "Formulas",
+       "Sorting and filtering"
+      ]
+     ],
+     [
+      "Analysis",
+      [
+       "Lookup functions",
+       "Charts",
+       "Summaries"
+      ]
+     ],
+     [
+      "Productivity",
+      [
+       "Cloud files",
+       "Shortcuts",
+       "Collaboration"
+      ]
+     ]
+    ],
+    "project": "A budget or marks tracker."
+   },
+   {
+    "price": 1499,
+    "time": "1 month",
+    "who": "Learners who want to start programming.",
+    "learn": [
+     "Think in steps",
+     "Write Python programs",
+     "Work with files"
+    ],
+    "modules": [
+     [
+      "Programming",
+      [
+       "Variables",
+       "Conditions",
+       "Loops"
+      ]
+     ],
+     [
+      "Structure",
+      [
+       "Functions",
+       "Lists",
+       "Errors"
+      ]
+     ],
+     [
+      "Projects",
+      [
+       "Reading files",
+       "Automation",
+       "Testing"
+      ]
+     ]
+    ],
+    "project": "A small program that automates a task."
+   }
+  ]
+ },
+ {
+  "name": "Stock Market",
+  "about": "Learn how markets work and how to think about risk.",
+  "tools": "A web browser and the course notes. Education only, with no stock tips or investment advice.",
+  "category": "finance",
+  "theme": "stock",
+  "symbol": "◫",
+  "levels": [
+   {
+    "price": 799,
+    "time": "1 month",
+    "who": "Complete beginners.",
+    "learn": [
+     "Explain shares and exchanges",
+     "Understand risk",
+     "Spot common scams"
+    ],
+    "modules": [
+     [
+      "Foundations",
+      [
+       "What a share is",
+       "Exchanges",
+       "SEBI's role"
+      ]
+     ],
+     [
+      "Accounts",
+      [
+       "Demat and trading accounts",
+       "Order types",
+       "Charges"
+      ]
+     ],
+     [
+      "Safety",
+      [
+       "Risk",
+       "Diversification",
+       "Scams and tips"
+      ]
+     ]
+    ],
+    "project": "A written personal risk checklist."
+   },
+   {
+    "price": 1499,
+    "time": "1 month",
+    "who": "Learners who know the basics.",
+    "learn": [
+     "Read company statements",
+     "Compare ratios",
+     "Read past price charts"
+    ],
+    "modules": [
+     [
+      "Fundamentals",
+      [
+       "Balance sheet",
+       "Profit and loss",
+       "Cash flow"
+      ]
+     ],
+     [
+      "Ratios",
+      [
+       "Valuation",
+       "Debt",
+       "Returns"
+      ]
+     ],
+     [
+      "Charts",
+      [
+       "Trends",
+       "Volume",
+       "Limits of charts"
+      ]
+     ]
+    ],
+    "project": "A study of a company using historical data."
+   },
+   {
+    "price": 2499,
+    "time": "1 month",
+    "who": "Learners who want a deeper method.",
+    "learn": [
+     "Plan position sizes",
+     "Understand derivative risks",
+     "Review decisions honestly"
+    ],
+    "modules": [
+     [
+      "Risk management",
+      [
+       "Position sizing",
+       "Loss limits",
+       "Portfolio balance"
+      ]
+     ],
+     [
+      "Derivatives",
+      [
+       "Futures",
+       "Options",
+       "Why many traders lose"
+      ]
+     ],
+     [
+      "Discipline",
+      [
+       "Behaviour traps",
+       "Journaling",
+       "Review"
+      ]
+     ]
+    ],
+    "project": "A paper-trading journal using historical data."
+   }
+  ]
+ }
+];
+const $=id=>document.getElementById(id);
+const safeText=value=>String(value??"");
+const homeView=$("homeView"),page=$("page");
+$("year").textContent=new Date().getFullYear();
+
+// Referral links such as ?ref=RAHUL (remembered in this browser only, until a database is added)
+let ref=new URLSearchParams(location.search).get("ref");
+try{if(ref&&/^[\w-]{1,30}$/.test(ref))localStorage.setItem("ref",ref);else ref=localStorage.getItem("ref")}catch(e){}
+if(ref&&/^[\w-]{1,30}$/.test(ref))$("announcement").textContent="Referred by "+ref;
+
+function showNotice(title,message="This feature is not available in this preview yet."){
+  $("dialogTitle").textContent=title;$("dialogMessage").textContent=message;
+  const dialog=$("noticeDialog");if(typeof dialog.showModal==="function")dialog.showModal();else alert(title+"\n"+message);
+}
+document.querySelectorAll("[data-soon]").forEach(button=>button.addEventListener("click",()=>showNotice(button.dataset.soon,"This is part of the next development phase. The current website is a frontend preview and does not yet process accounts, payments or enrolments.")));
+
+$("joinReseller").href=wa("Hello EDVANTA, I want to join as a reseller. My name is ");
+$("socials").innerHTML=Object.entries(SOCIAL).map(([n,u])=>u?`<a href="${u}" target="_blank" rel="noopener">${n}</a>`:`<span>${n} (coming soon)</span>`).join("");
+
+const mail=`<a href="mailto:${EMAIL}">${EMAIL}</a>`;
+const info={
+ contact:["Contact us",`<p>EDVANTA, run by Akaaljot Singh Tiwana.</p><p>Email: ${mail}<br>Phone: <a href="tel:+${PHONE}">+91 84278 55075</a><br><a href="${wa("Hello EDVANTA")}" target="_blank" rel="noopener">Message us on WhatsApp</a></p>`],
+ refunds:["Refund policy",`<p><strong>All course purchases are final and non-refundable.</strong> Please read the course outline and price before you pay.</p><p>If you are charged twice, or you pay and do not receive access, contact ${mail}. We will fix the problem or return the amount.</p>`],
+ terms:["Terms",`<ul><li>Each purchase gives one learner one month of access to recorded videos and notes.</li><li>Do not share, copy or resell the course material itself.</li><li>If you are under 18, you need a parent or guardian's permission to buy a course or join as a reseller.</li><li>Stock market lessons are for education only. They are not investment advice or stock tips.</li><li>Resellers earn 30% of each completed sale made through their referral code, as points (1 point = ₹1), and may request a withdrawal at any time. No income is guaranteed.</li><li>Purchases are non-refundable. See the <a href="#refunds">refund policy</a>.</li></ul>`],
+ privacy:["Privacy",`<p>This website has no sign-up form yet. It saves a referral code in your browser, if you arrived through a referral link. Fonts are loaded from Google Fonts.</p><p>If you message, call or email us, we receive your contact details and message, and use them to reply and manage your enrolment. A referral code is included in your enrolment message if you have one. We do not sell your details. To have them deleted, email ${mail}.</p>`]
+};
+
+function renderCourses(){
+ const query=$("courseSearch").value.trim().toLowerCase();
+ const active=document.querySelector(".filter[aria-pressed='true']")?.dataset.filter||"all";
+ const visible=courses.map((c,i)=>({...c,index:i})).filter(c=>{
+   const matchesText=[c.name,c.about,c.tools].join(" ").toLowerCase().includes(query);
+   const matchesCategory=active==="all"||c.category===active;
+   return matchesText&&matchesCategory;
+ });
+ $("courseList").innerHTML=visible.length?visible.map(c=>`
+  <article class="course-card">
+   <div class="course-art ${c.theme}"><span class="art-symbol" aria-hidden="true">${c.symbol}</span><div class="art-title">${safeText(c.name)}</div></div>
+   <div class="course-content">
+    <div class="course-meta"><span>${c.category.toUpperCase()}</span><span>3 learning levels</span></div>
+    <h3>${safeText(c.name)}</h3><p>${safeText(c.about)}</p>
+    <div class="course-bottom"><div class="start-price"><small>Starting from</small><strong>₹${Math.min(...c.levels.map(l=>l.price)).toLocaleString("en-IN")}</strong></div><a class="btn small" href="#course/${c.index}">Explore course →</a></div>
+   </div>
+  </article>`).join(""):`<div class="empty-state">No courses match that search. Try another keyword or category.</div>`;
+}
+$("courseSearch").addEventListener("input",renderCourses);
+document.querySelectorAll(".filter").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".filter").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+ renderCourses();
+}));
+renderCourses();
+
+function updateCommission(){
+ const sales=Number($("salesRange").value)||0;
+ $("salesCount").textContent=sales;
+ $("commissionValue").textContent="₹"+Math.round(sales*999*.3).toLocaleString("en-IN");
+}
+$("salesRange").addEventListener("input",updateCommission);updateCommission();
+
+const names=["Basic","Intermediate","Advanced"];
+function renderCoursePage(index){
+ const c=courses[index];
+ if(!c){page.innerHTML='<a class="back-link" href="#courses">← Back to courses</a><div class="empty-state">That course could not be found. Please return to the course catalogue.</div>';return;}
+ const list=items=>items.map(item=>`<li>${safeText(item)}</li>`).join("");
+ page.innerHTML=`
+  <a class="back-link" href="#courses">← Back to all courses</a>
+  <div class="course-detail-head"><div class="kicker">EDVANTA COURSE</div><h1>${safeText(c.name)}</h1><p>${safeText(c.about)} Explore the learning levels below and choose the one that best matches your current experience.</p></div>
+  <div class="tabs" role="group" aria-label="Choose course level">${names.map((n,i)=>`<button type="button" data-level="${i}" aria-pressed="${i===0}">${n}</button>`).join("")}</div>
+  <div id="levelContent"></div>`;
+ const pick=i=>{
+  const level=c.levels[i];
+  page.querySelectorAll(".tabs button").forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+  $("levelContent").innerHTML=`
+   <div class="cols">
+    <section class="detail-main">
+     <h3>Who this level is for</h3><p>${safeText(level.who)}</p>
+     <h3>What you'll learn</h3><ul>${list(level.learn)}</ul>
+     <h3>Course syllabus</h3>${level.modules.map((m,k)=>`<details ${k===0?"open":""}><summary>Module ${k+1}: ${safeText(m[0])}</summary><ul>${list(m[1])}</ul></details>`).join("")}
+     <h3>Your final project</h3><p>${safeText(level.project)}</p>
+     <div class="notice">To enrol, message us on WhatsApp. We will confirm availability and payment details.</div>
+    </section>
+    <aside class="purchase-card">
+     <div class="kicker">${names[i]} LEVEL</div><div class="price">₹${level.price.toLocaleString("en-IN")}</div>
+     <p>Course length: <strong>${safeText(level.time)}</strong></p>
+     <p>Suggested tools: ${safeText(c.tools)}</p>
+     <ul class="purchase-list"><li>Structured modules</li><li>Recorded videos and notes</li><li>One month of access</li><li>Final project brief</li></ul>
+     <a class="btn" target="_blank" rel="noopener" href="${wa(`Hello EDVANTA, I want to enrol in ${c.name} (${names[i]}), ₹${level.price}.`+(ref?` Referral code: ${ref}`:""))}">Enrol on WhatsApp</a>
+     <p style="margin:12px 0 0">Non-refundable. Read the <a href="#refunds">refund policy</a> before paying.</p>
+    </aside>
+   </div>`;
+ };
+ page.querySelectorAll(".tabs button").forEach(button=>button.addEventListener("click",()=>pick(Number(button.dataset.level))));
+ pick(0);
+}
+function route(){
+ const match=location.hash.match(/^#course\/(\d+)$/);
+ const doc=info[location.hash.slice(1)];
+ const sub=!!(match||doc);
+ homeView.hidden=sub;
+ page.hidden=!sub;
+ if(match)renderCoursePage(Number(match[1]));
+ else if(doc)page.innerHTML=`<a class="back-link" href="#courses">← Back to courses</a><div class="info"><h1>${doc[0]}</h1>${doc[1]}</div>`;
+ if(sub)window.scrollTo({top:0,behavior:"instant"});
+ else if(location.hash){const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView({behavior:"smooth"});}
+}
+window.addEventListener("hashchange",route);route();
+
+const menuToggle=$("menuToggle"),navLinks=$("navLinks");
+menuToggle.addEventListener("click",()=>{
+ const open=navLinks.classList.toggle("open");
+ menuToggle.setAttribute("aria-expanded",String(open));
+ menuToggle.setAttribute("aria-label",open?"Close navigation":"Open navigation");
+ menuToggle.textContent=open?"✕":"☰";
+});
+navLinks.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+ navLinks.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰";
+}));
+
+// Ambient particle network: subtle movement, cursor connections and responsive density.
+(()=>{
+ const canvas=$("fx"),ctx=canvas.getContext("2d"),glow=$("cursorGlow");
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ let w=0,h=0,dpr=1,particles=[],mouse={x:-1000,y:-1000},raf=0,lastDraw=0;
+ const pointerFine=matchMedia("(pointer:fine)").matches;
+ function resize(){
+  w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,1.6);
+  canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+  canvas.style.width=w+"px";canvas.style.height=h+"px";
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  const count=Math.min(w<650?34:72,Math.round(w*h/(w<650?23000:17000)));
+  particles=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.25+.65}));
+ }
+ function draw(time){
+  if(document.hidden){raf=0;return}
+  if(time-lastDraw<30){raf=requestAnimationFrame(draw);return}
+  lastDraw=time;ctx.clearRect(0,0,w,h);
+  for(let i=0;i<particles.length;i++){
+   const p=particles[i];p.x+=p.vx;p.y+=p.vy;
+   if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+   ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle="rgba(205,195,255,.7)";ctx.fill();
+   for(let j=i+1;j<particles.length;j++){
+    const q=particles[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);
+    if(d<105){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(139,92,246,${(1-d/105)*.22})`;ctx.lineWidth=.7;ctx.stroke()}
+   }
+   const md=Math.hypot(p.x-mouse.x,p.y-mouse.y);
+   if(md<155){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mouse.x,mouse.y);ctx.strokeStyle=`rgba(103,232,249,${(1-md/155)*.38})`;ctx.lineWidth=.8;ctx.stroke()}
+  }
+  raf=requestAnimationFrame(draw);
+ }
+ function start(){if(!reduced&&!raf)raf=requestAnimationFrame(draw)}
+ function stop(){if(raf){cancelAnimationFrame(raf);raf=0}}
+ resize();start();addEventListener("resize",resize,{passive:true});
+ document.addEventListener("visibilitychange",()=>document.hidden?stop():start());
+ if(pointerFine&&!reduced){
+  addEventListener("pointermove",e=>{
+   mouse.x=e.clientX;mouse.y=e.clientY;glow.style.opacity=".9";
+   glow.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0)`;
+  },{passive:true});
+  addEventListener("pointerleave",()=>{mouse.x=mouse.y=-1000;glow.style.opacity="0"});
+ }
+})();
+
+// Scroll progress and restrained cursor-responsive interactions.
+(()=>{
+ const progress=$("scrollProgress");
+ let ticking=false;
+ function update(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  progress.style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  ticking=false;
+ }
+ addEventListener("scroll",()=>{if(!ticking){requestAnimationFrame(update);ticking=true}},{passive:true});
+ addEventListener("resize",update,{passive:true});update();
+ if(!matchMedia("(pointer:fine)").matches||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ let activeCard=null,activeButton=null;
+ const reset=()=>{
+  if(activeCard)activeCard.style.transform="";
+  if(activeButton)activeButton.style.transform="";
+  activeCard=activeButton=null;
+ };
+ addEventListener("pointermove",e=>{
+  const card=e.target.closest(".course-card,.value-card,.step,.learning-card");
+  const button=e.target.closest(".btn,.filter,.tabs button");
+  if(activeCard&&activeCard!==card)activeCard.style.transform="";
+  if(activeButton&&activeButton!==button)activeButton.style.transform="";
+  activeCard=card;activeButton=button;
+  if(card){
+   const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+   card.style.setProperty("--mx",`${x*100}%`);card.style.setProperty("--my",`${y*100}%`);
+   card.style.transform=`perspective(900px) rotateX(${(0.5-y)*4}deg) rotateY(${(x-.5)*5}deg) translateY(-3px)`;
+  }
+  if(button){
+   const r=button.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2;
+   button.style.transform=`translate(${dx*.09}px,${dy*.13}px)`;
+  }
+ });
+ addEventListener("pointerout",e=>{if(!e.relatedTarget)reset()});
+ addEventListener("blur",reset);
+})();
+
+// Scroll-linked pinned story: the viewport stays put while its panels transition.
+(()=>{
+ const section=document.querySelector(".scroll-story");
+ if(!section)return;
+ const panels=[...section.querySelectorAll(".story-panel")];
+ const labels=[
+  ["01 / START WITH CURIOSITY","A skill is just<br><span class='gradient-text'>the beginning.</span>","The best learning experience makes you want to explore, experiment and see what you can create next."],
+  ["02 / BUILD YOUR FOUNDATION","Understand it.<br><span class='gradient-text'>Then go further.</span>","Clear learning paths help you make sense of the fundamentals before you move on to more ambitious work."],
+  ["03 / MAKE IT REAL","Knowledge becomes<br><span class='gradient-text'>something you make.</span>","Practise with purpose. Bring the ideas together in a project that shows what you can do."],
+  ["04 / KEEP EVOLVING","Your next idea<br><span class='gradient-text'>starts here.</span>","Build on what you have learned, try a new challenge and keep making your work better."]
+ ];
+ let current=-1,scheduled=false;
+ function render(){
+  const rect=section.getBoundingClientRect();
+  const scrollable=section.offsetHeight-innerHeight+76;
+  const passed=Math.max(0,Math.min(1,(-rect.top+76)/Math.max(1,scrollable)));
+  const index=Math.min(3,Math.floor(passed*4));
+  if(index!==current){
+   panels.forEach((panel,i)=>{
+    panel.classList.remove("active","exit-left","exit-right");
+    if(i===index)panel.classList.add("active");
+    else if(i<index)panel.classList.add("exit-left");
+    else panel.classList.add("exit-right");
+   });
+   $("storyLabel").textContent=labels[index][0];
+   $("storyHeading").innerHTML=labels[index][1];
+   $("storyDescription").textContent=labels[index][2];
+   $("storyNumber").textContent=String(index+1).padStart(2,"0");
+   $("storyProgressFill").style.width=((index+1)*25)+"%";
+   current=index;
+  }
+  scheduled=false;
+ }
+ function onScroll(){if(!scheduled){requestAnimationFrame(render);scheduled=true}}
+ addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll,{passive:true});render();
+})();
+
+</script>
+</body>
+</html>
